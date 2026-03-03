@@ -1,0 +1,15 @@
+smartwatch\queue.o: ..\FreeRTOS\source\queue.c
+smartwatch\queue.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+smartwatch\queue.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\string.h
+smartwatch\queue.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\queue.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\queue.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\queue.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\queue.o: ../FreeRTOS/include/projdefs.h
+smartwatch\queue.o: ../FreeRTOS/include/portable.h
+smartwatch\queue.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\queue.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\queue.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\queue.o: ../FreeRTOS/include/task.h
+smartwatch\queue.o: ../FreeRTOS/include/list.h
+smartwatch\queue.o: ../FreeRTOS/include/queue.h

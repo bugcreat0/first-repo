@@ -1,0 +1,12 @@
+smartwatch\port.o: ..\FreeRTOS\portable\RVDS\ARM_CM3\port.c
+smartwatch\port.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\port.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\port.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\port.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\port.o: ../FreeRTOS/include/projdefs.h
+smartwatch\port.o: ../FreeRTOS/include/portable.h
+smartwatch\port.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\port.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\port.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\port.o: ../FreeRTOS/include/task.h
+smartwatch\port.o: ../FreeRTOS/include/list.h

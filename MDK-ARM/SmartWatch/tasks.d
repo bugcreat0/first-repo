@@ -1,0 +1,16 @@
+smartwatch\tasks.o: ..\FreeRTOS\source\tasks.c
+smartwatch\tasks.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+smartwatch\tasks.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\string.h
+smartwatch\tasks.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\tasks.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\tasks.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\tasks.o: ../FreeRTOS/include/projdefs.h
+smartwatch\tasks.o: ../FreeRTOS/include/portable.h
+smartwatch\tasks.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\tasks.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\tasks.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\tasks.o: ../FreeRTOS/include/task.h
+smartwatch\tasks.o: ../FreeRTOS/include/list.h
+smartwatch\tasks.o: ../FreeRTOS/include/timers.h
+smartwatch\tasks.o: ../FreeRTOS/include/stack_macros.h

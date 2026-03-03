@@ -1,0 +1,13 @@
+smartwatch\croutine.o: ..\FreeRTOS\source\croutine.c
+smartwatch\croutine.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\croutine.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\croutine.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\croutine.o: ../FreeRTOS/include/projdefs.h
+smartwatch\croutine.o: ../FreeRTOS/include/portable.h
+smartwatch\croutine.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\croutine.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\croutine.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\croutine.o: ../FreeRTOS/include/task.h
+smartwatch\croutine.o: ../FreeRTOS/include/list.h
+smartwatch\croutine.o: ../FreeRTOS/include/croutine.h

@@ -1,0 +1,14 @@
+smartwatch\stream_buffer.o: ..\FreeRTOS\source\stream_buffer.c
+smartwatch\stream_buffer.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\stream_buffer.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\string.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\stream_buffer.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/projdefs.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/portable.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\stream_buffer.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/task.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/list.h
+smartwatch\stream_buffer.o: ../FreeRTOS/include/stream_buffer.h

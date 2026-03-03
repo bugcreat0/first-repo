@@ -1,0 +1,14 @@
+smartwatch\heap_4.o: ..\FreeRTOS\portable\MemMang\heap_4.c
+smartwatch\heap_4.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+smartwatch\heap_4.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\string.h
+smartwatch\heap_4.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\heap_4.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\heap_4.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\heap_4.o: ../FreeRTOS/include/projdefs.h
+smartwatch\heap_4.o: ../FreeRTOS/include/portable.h
+smartwatch\heap_4.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\heap_4.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\heap_4.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\heap_4.o: ../FreeRTOS/include/task.h
+smartwatch\heap_4.o: ../FreeRTOS/include/list.h

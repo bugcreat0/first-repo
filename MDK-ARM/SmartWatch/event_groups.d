@@ -1,0 +1,15 @@
+smartwatch\event_groups.o: ..\FreeRTOS\source\event_groups.c
+smartwatch\event_groups.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+smartwatch\event_groups.o: ../FreeRTOS/include/FreeRTOS.h
+smartwatch\event_groups.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+smartwatch\event_groups.o: E:\Keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+smartwatch\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+smartwatch\event_groups.o: ../FreeRTOS/include/projdefs.h
+smartwatch\event_groups.o: ../FreeRTOS/include/portable.h
+smartwatch\event_groups.o: ../FreeRTOS/include/deprecated_definitions.h
+smartwatch\event_groups.o: ../FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+smartwatch\event_groups.o: ../FreeRTOS/include/mpu_wrappers.h
+smartwatch\event_groups.o: ../FreeRTOS/include/task.h
+smartwatch\event_groups.o: ../FreeRTOS/include/list.h
+smartwatch\event_groups.o: ../FreeRTOS/include/timers.h
+smartwatch\event_groups.o: ../FreeRTOS/include/event_groups.h
